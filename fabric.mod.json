@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "tiertag",
+  "version": "1.0.0+26.1.2",
+  "name": "Tier Tag",
+  "description": "Atur tier PvP di samping nickname.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.tiertag.TierTag"] },
+  "mixins": ["tiertag.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}

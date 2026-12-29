@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.tiertag.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["PlayerMixin", "LivingEntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
